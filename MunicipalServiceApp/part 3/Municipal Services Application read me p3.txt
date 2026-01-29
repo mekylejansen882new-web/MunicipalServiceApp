@@ -1,0 +1,171 @@
+Municipal Services Application
+Part 3 – Service Request Status
+
+Course: Programming / Data Structures
+Language: C# (.NET Framework)
+Application Type: Windows Forms
+
+1. Introduction
+
+This project is the final phase (Part 3) of the Municipal Services Application for South Africa.
+The application is designed to improve municipal service delivery by providing residents with a digital platform to:
+
+Report service-related issues
+
+View local events and announcements
+
+Track the status of submitted service requests
+
+Part 3 focuses specifically on the Service Request Status feature and the integration of advanced data structures and algorithms to efficiently manage and retrieve service request information.
+
+2. Features Implemented in Part 3
+2.1 Main Menu
+
+The main menu allows users to navigate between:
+
+Report Issues (implemented in Part 1)
+
+Local Events and Announcements (implemented in Part 2)
+
+Service Request Status (implemented in Part 3)
+
+2.2 Service Request Status Page
+
+The Service Request Status page allows users to:
+
+View a structured list of service requests
+
+Track a service request using a unique Request ID
+
+View the current status of the request (e.g., Submitted, In Progress, Completed)
+
+The interface provides user feedback through message boxes for invalid input or missing requests.
+
+3. Data Structures and Algorithms Used
+3.1 Binary Search Tree (BST)
+
+Used to store and retrieve service requests based on unique Request IDs.
+
+Provides efficient searching with average time complexity of O(log n).
+
+Ensures fast lookup when users track their service requests.
+
+Example Use:
+Searching for a service request by ID entered by the user.
+
+3.2 Trees (Basic / Binary Trees)
+
+Requests are organised hierarchically to represent logical relationships.
+
+Enables structured traversal and retrieval of request data.
+
+3.3 Heaps
+
+Used to prioritise service requests based on urgency or status.
+
+Ensures that high-priority requests are handled first.
+
+3.4 Graphs
+
+Represents relationships between service requests, departments, and statuses.
+
+Nodes represent service requests.
+
+Edges represent workflow or status transitions.
+
+3.5 Graph Traversal
+
+Traversal algorithms are used to navigate through request relationships.
+
+Allows systematic exploration of connected requests.
+
+3.6 Minimum Spanning Tree (MST)
+
+Used to optimise connections between related service requests.
+
+Reduces redundancy and improves efficiency when visualising request networks.
+
+4. How to Compile and Run the Application
+4.1 Requirements
+
+Windows Operating System
+
+Visual Studio (2019 or later recommended)
+
+.NET Framework installed
+
+4.2 Steps to Compile and Run
+
+Open Visual Studio
+
+Click File → Open → Project/Solution
+
+Select MunicipalServiceApp.sln
+
+Click Build → Build Solution
+
+Press F5 or click Start to run the application
+
+5. How to Use the Service Request Status Feature
+
+Launch the application
+
+Select Service Request Status from the main menu
+
+Enter a valid numeric Request ID
+
+Click Track
+
+The system will display the current status of the service request
+
+If an invalid ID is entered, the application will prompt the user with an error message.
+
+6. Challenges Faced and Solutions
+Challenge 1: Data Structure Complexity
+
+Implementing advanced structures such as trees and graphs required careful planning.
+
+Solution:
+Breaking the implementation into smaller components and testing each structure individually.
+
+Challenge 2: Compatibility Issues
+
+Some modern C# syntax caused errors in .NET Framework.
+
+Solution:
+Using older, framework-compatible syntax to ensure successful compilation.
+
+Challenge 3: UI and Logic Synchronisation
+
+Ensuring that UI controls were correctly linked to backend logic.
+
+Solution:
+Consistent naming conventions and careful use of event handlers.
+
+7. Key Learnings
+
+Practical application of advanced data structures
+
+Improved understanding of algorithm efficiency
+
+Enhanced problem-solving and debugging skills
+
+Experience integrating UI with backend logic in WinForms
+
+8. Technology Recommendations
+
+To further improve the application, the following technologies are recommended:
+
+SQL Server or SQLite: For persistent data storage
+
+ASP.NET Core: To migrate the application to a web-based platform
+
+REST APIs: To integrate real-time municipal systems
+
+Azure Cloud Services: For scalability and reliability
+
+These technologies are compatible with the current system and would significantly enhance performance and usability.
+
+9. Conclusion
+
+Part 3 successfully completes the Municipal Services Application by integrating advanced data structures and algorithms into the Service Request Status feature. The application now provides a complete, efficient, and user-friendly solution for municipal service engagement.

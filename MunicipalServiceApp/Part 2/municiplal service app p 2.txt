@@ -1,0 +1,91 @@
+README – Municipal Services Application (PART 2)
+Project Title
+
+Municipal Services Application – Part 2
+Local Events and Announcements Module
+
+Project Description
+
+This C# .NET Framework Windows Forms application is developed to improve citizen engagement and service delivery within South African municipalities.
+
+Part 2 extends the functionality implemented in Part 1 by introducing the Local Events and Announcements feature. This module allows citizens to view, search, and receive recommendations for municipal events and announcements using advanced data structures and algorithms.
+
+System Requirements
+
+Windows Operating System
+
+Visual Studio 2019 or later
+
+.NET Framework 4.8
+
+How to Compile the Application
+
+Open Visual Studio
+
+Open the solution file (MunicipalServicesApp.sln)
+
+Allow Visual Studio to restore any required packages
+
+Build the solution by pressing:
+Ctrl + Shift + B
+
+How to Run the Application
+
+Open the solution in Visual Studio
+
+Press F5 or click Start
+
+The Main Menu will appear on startup
+
+How to Use the Application (Part 2)
+Main Menu
+
+Select Report Issues (implemented in Part 1)
+
+Select Local Events and Announcements (implemented in Part 2)
+
+Service Request Status is disabled and will be implemented in a later part
+
+Local Events and Announcements
+
+Click Local Events and Announcements from the main menu
+
+View a list of upcoming municipal events
+
+Use the following search options:
+
+Search by category
+
+Search by date
+
+Click Search to filter events
+
+View recommended events in the “Recommended for You” section
+
+Recommendations are based on previous user searches
+
+Data Structures Used (Part 2)
+
+The following advanced data structures are used to meet the technical requirements:
+
+SortedDictionary<DateTime, List<EventItem>>
+Used to organise and display events chronologically
+
+Dictionary<string, List<EventItem>>
+Used for fast lookup of events by category
+
+HashSet<string>
+Used to store unique event categories
+
+Queue<EventItem>
+Used to manage upcoming events in order
+
+PriorityQueue<EventItem, int>
+Used to manage high-priority or important events
+
+Dictionary<string, int> (Search History)
+Used to track user search patterns for recommendations
+
+Recommendation Feature
+
+The recommendation feature analyses user search behaviour by tracking the most frequently searched event categories. Based on this data, related events are suggested to the user in a dedicated recommendation section, enhancing user engagement and usability.

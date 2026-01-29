@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace MunicipalServiceApp
+{
+    public class ServiceRequest
+    {
+        public int RequestId { get; set; }
+        public string Location { get; set; }
+        public string Category { get; set; }
+        public string Status { get; set; }
+        public int Priority { get; set; }
+    }
+
+}
